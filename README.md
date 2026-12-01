@@ -1,2 +1,7 @@
 # granduniversebox
-Grand Universe Box — offline radio simulator for Mac OS, Windows and iOS. Site and updates.
+Grand Universe Box — radio stations made from your own music, for Mac, iPhone and iPad. Site and updates.
+
+- **Making stations:** [making-stations.md](making-stations.md) — folders, file names, the editor, closing and sharing.
+- **Example stations:** `stations/index.json` (read by the app's *Get Example Stations*).
+- **Update check:** `update.json` (signed; the app checks it about once a day).
+- **Privacy Policy and Terms:** [privacy.html](privacy.html), [terms.html](terms.html).
