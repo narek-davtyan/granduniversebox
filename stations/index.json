@@ -1,0 +1,43 @@
+{
+  "format": "gab-catalogue",
+  "version": 1,
+  "title": "Grand Universe Box — example stations",
+  "stations": [
+    {
+      "id": "PrtHlcyn1964~Breakwater98~Surf~SonnyReyes~202612042129~MP3-44-192",
+      "file": "PrtHlcyn1964~Breakwater98~Surf~SonnyReyes~202612042129~MP3-44-192.gub",
+      "url": "https://github.com/narek-davtyan/granduniversebox/releases/download/stations-v1/PrtHlcyn1964.Breakwater98.Surf.SonnyReyes.202612042129.MP3-44-192.gub",
+      "size": 49978723,
+      "sha256": "6e77493d473d9e7a1dcd37f45d11dfc6772f9c905578aa1f635a6139bcbbed9a",
+      "name": "Breakwater 98",
+      "world": "Port Halcyon 1964",
+      "genre": "Surf",
+      "dj": "Sonny Reyes",
+      "quality": "MP3 192"
+    },
+    {
+      "id": "PrtHlcyn1976~LighthouseRock104~Rock~GlTrsctt~202612042129~MP3-44-192",
+      "file": "PrtHlcyn1976~LighthouseRock104~Rock~GlTrsctt~202612042129~MP3-44-192.gub",
+      "url": "https://github.com/narek-davtyan/granduniversebox/releases/download/stations-v1/PrtHlcyn1976.LighthouseRock104.Rock.GlTrsctt.202612042129.MP3-44-192.gub",
+      "size": 47721447,
+      "sha256": "cc989cdba36cdd9b7aaf232df069195abb75d4ae7d3ae9bbc3a0195505f8942c",
+      "name": "Lighthouse Rock 104",
+      "world": "Port Halcyon 1976",
+      "genre": "Rock",
+      "dj": "Gil Truscott",
+      "quality": "MP3 192"
+    },
+    {
+      "id": "PrtHlcyn1984~Neon91~NewWave~VeraLux~202612042129~MP3-44-192",
+      "file": "PrtHlcyn1984~Neon91~NewWave~VeraLux~202612042129~MP3-44-192.gub",
+      "url": "https://github.com/narek-davtyan/granduniversebox/releases/download/stations-v1/PrtHlcyn1984.Neon91.NewWave.VeraLux.202612042129.MP3-44-192.gub",
+      "size": 45817123,
+      "sha256": "9d5023b522e139d2d500f3046d245ab273ec45cc062b82deaba2a5abd6c6962f",
+      "name": "Neon 91",
+      "world": "Port Halcyon 1984",
+      "genre": "New Wave",
+      "dj": "Vera Lux",
+      "quality": "MP3 192"
+    }
+  ]
+}
