@@ -49,13 +49,13 @@ The part of the day: morning 05–09, day 10–11, afternoon 12–16, evening 17
 ## 4. Closing and sharing a station (Mac)
 
 - **Station ▸ Close Station (.gub)** turns the open folder into one signed, protected `.gub` file. Closed stations play on any copy of the app but can't be opened in other programs, and only the editor who closed one can reopen it. Keep a backup of your editor key: export the preferences file (Settings ▸ Library ▸ Preferences file ▸ Export…).
-- **Share** a `.gub`: send the file (AirDrop, Mail, a link), or put it on the web — a catalogue or a GitHub Release — and others add it with **Get Example Stations** (change the address to yours) or by opening the file.
+- **Share** a `.gub`: send the file (AirDrop, Mail, a link), or put it on the web — a catalogue or a GitHub Release — and others add it with **Get Stations** (change the address to yours) or by opening the file.
 - **To your own iPhone:** Settings ▸ Listen to My Mac ▸ Stations on This Mac.
 
 ### Publishing your own catalogue
 1. Close your stations; put the `.gub` files into a GitHub Release (assets).
 2. Make the catalogue file with `tools/gab_catalogue.py` (it lists each file with its size and checksum) and save it as `stations/index.json` on your website.
-3. Give people that address: they paste it into **Get Example Stations** and choose the stations they want. Every download is checked (size, checksum, signature) before it is added.
+3. Give people that address: they paste it into **Get Stations** and choose the stations they want. Every download is checked (size, checksum, signature) before it is added.
 
 ## 5. With an AI assistant (Mac)
 
