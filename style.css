@@ -31,3 +31,6 @@ td:first-child{white-space:nowrap}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em}
 pre{overflow-x:auto;padding:12px 14px;border-radius:8px;background:rgba(127,127,127,.12)}
 .req{font-size:.8em;opacity:.7}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;padding:10px 20px;border-radius:10px;margin:4px 10px 4px 0}
+.btn:hover{text-decoration:none;opacity:.9}
+.btn.alt{background:var(--panel);color:var(--text);border:1px solid var(--line)}
