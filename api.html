@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>API reference — Grand Universe Box</title>
-<meta name="description" content="The Local API and the connector for AI assistants (MCP) of Grand Universe Box for Mac.">
+<meta name="description" content="The Local API and the connector for AI assistants (MCP) of Grand Universe Box for Mac and Windows.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="api">
@@ -14,20 +14,20 @@
 </header>
 <main>
 <h1>API reference</h1>
-<p class="meta">Grand Universe Box for Mac · Local API v1 · connector for AI assistants (MCP) 2.0.0</p>
+<p class="meta">Grand Universe Box for Mac and Windows (beta) · Local API v1 · connector for AI assistants (MCP) 2.0.0</p>
 <nav class="toc"><a href="#on">Switching it on</a><a href="#basics">Basics</a><a href="#reading">Reading</a><a href="#changing">Changing</a><a href="#owned">Who changes what</a><a href="#without">Never airs</a><a href="#mcp">Connector (MCP)</a><a href="#tools">Tools</a></nav>
 <p class="legend"><span class="m get">GET</span> reads · <span class="m post">POST</span> makes or runs · <span class="m patch">PATCH</span> changes · <span class="m put">PUT</span> sets · <span class="m delete">DELETE</span> drops · <span class="req">required</span> argument</p>
 
-<p>Everything the Mac's station editor does can also be done by other programs on your Mac: read your library, add DJ clips, create and change stations, close and reopen them, get stations from the web. There are two ways in:</p>
+<p>Everything the station editor does can also be done by other programs on your Mac or Windows PC: read your library, add DJ clips, create and change stations, close and reopen them, get stations from the web. There are two ways in:</p>
 <ul>
 <li><b>The Local API</b> — plain HTTP with JSON, for your own scripts.</li>
 <li><b>The connector for AI assistants (MCP)</b> — the same operations as tools an AI assistant such as Claude can use.</li>
 </ul>
-<p class="note">Both are on the <b>Mac only</b>, <b>off until you switch them on</b>, and listen <b>only on your own Mac</b> (127.0.0.1) — never on your network or the internet. They can change your library: keep the token to yourself, and prefer <code>"dry_run": true</code> first.</p>
+<p class="note">Both are in the <b>Mac app and the Windows beta</b>, <b>off until you switch them on</b>, and listen <b>only on your own computer</b> (127.0.0.1) — never on your network or the internet. They can change your library: keep the token to yourself, and prefer <code>"dry_run": true</code> first.</p>
 
 <h2 id="on">Switching it on</h2>
 <ol>
-<li>Grand Universe Box ▸ Settings ▸ <b>Connections</b> ▸ <b>Local API</b>: switch it on.</li>
+<li>Settings ▸ <b>Connections</b> ▸ <b>Local API</b> (Mac: Grand Universe Box ▸ Settings…; Windows: the Settings window): switch it on.</li>
 <li>The port is <b>47147</b> unless you change it (when another app uses it, the next free one is taken and shown).</li>
 <li><b>Token ▸ Copy</b> gives the access token. Make a new one there at any time; the old one stops working.</li>
 </ol>
@@ -131,9 +131,10 @@ curl -s -H "Authorization: Bearer $TOKEN" http://127.0.0.1:47147/v1/stations</co
 <h2 id="mcp">Connector for AI assistants (MCP)</h2>
 <p>The connector is built into the app; nothing else to install. It needs the Local API switched on.</p>
 <ul>
-<li><b>Claude desktop app:</b> Settings ▸ Connections ▸ Claude ▸ <b>Add to Claude…</b> — choose Claude's <code>claude_desktop_config.json</code>; the app adds its entry (it runs the app with <code>--mcp</code>). Restart Claude.</li>
+<li><b>Claude desktop app, Mac:</b> Settings ▸ Connections ▸ Claude ▸ <b>Add to Claude…</b> — choose Claude's <code>claude_desktop_config.json</code>; the app adds its entry (it runs the app with <code>--mcp</code>). Restart Claude.</li>
+<li><b>Claude desktop app, Windows:</b> Settings ▸ Connections ▸ Claude ▸ <b>Add to Claude</b> — the app writes its entry into Claude's <code>claude_desktop_config.json</code> itself (a <code>.bak</code> of the old file is kept) and runs the app with <code>--mcp</code>, so there is no token to copy. Quit and reopen Claude; the app opens when a tool is used.</li>
 <li><b>Claude Code</b> (or any client that speaks MCP over HTTP): copy the command from the same place — <code>claude mcp add --transport http grandaudiobox http://127.0.0.1:47147/mcp --header "Authorization: Bearer &lt;token&gt;"</code></li>
-<li><b>Other clients</b> (stdio): run <code>"/Applications/Grand Universe Box.app/Contents/MacOS/Grand Universe Box" --mcp</code>.</li>
+<li><b>Other clients</b> (stdio): on the Mac run <code>"/Applications/Grand Universe Box.app/Contents/MacOS/Grand Universe Box" --mcp</code>; on Windows run <code>GrandUniverseBox.exe --mcp</code> (the full path of the app's exe).</li>
 </ul>
 <p>An assistant should call <code>gab_rules</code> first. Song files sent with <code>gab_send_file</code> must be in your Music or Downloads folder or the library folder.</p>
 
