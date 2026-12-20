@@ -14,25 +14,31 @@
 </header>
 <main>
 <h1>Version 2026.12</h1>
-<p class="meta">Release notes · December 2026 · latest build 2026.12.80</p>
+<p class="meta">Release notes · December 2026 · latest build 2026.12.116</p>
 
 <p>Grand Universe Box now fits on your iPhone and iPad as well as on the Mac. From this release on, versions are named by year and month.</p>
 
+<h2>Windows beta</h2>
+<p>Grand Universe Box 2026.12.1 (build 1) for Windows is a portable beta for 64-bit Windows 10 (version 1809 or later) and Windows 11: unzip and run. It plays open and closed stations and shares your ratings, station order, looks and profiles with your Mac, iPhone and iPad through iCloud for Windows. It is not signed yet, so Windows may show a warning the first time (More info, then Run anyway). It includes the LAME MP3 encoder (LGPL) as a separate file, with its license in the LICENSES folder.</p>
+
 <h2>New</h2>
 <ul>
+<li><b>Convert Station to MP3</b> (Mac, Station menu): a FLAC station as MP3 320 kbps — an open station, or straight into a closed .gub without an open copy on the way, to save disk space. 44.1 kHz, or 48 kHz from a 48 kHz or higher station. Gapless, tagged, and everything measured carries over. The converted station keeps the FLAC's version, so the FLAC keeps playing on your Mac. The encoder is LAME 4.1 (December 2026), built into the app.</li>
 <li><b>Get Example Stations</b>: free example stations from this site, listed and downloaded in a minute. The app itself comes without music and stations.</li>
 <li><b>Wake up to the radio</b>: on the Mac, radio alarms with a fade-in, a volume and the days you choose (Settings, or Controls ▸ Alarms…). On iPhone and iPad, make a Time of Day automation in Shortcuts with the action "Wake Up to a Station".</li>
 <li><b>A top of the hour for each station</b>: the hour's break (station ID, sponsor, newscast) now comes at its own moment on each station, a few minutes either side of the hour, and some hours go without one, as on real radio.</li>
 <li><b>Never airs</b> (Mac editor): a station can go without commercials, sponsors, news, weather, traffic, sports or horoscopes. Nothing of those kinds plays after its songs, not even from the rest of the station or its world. Also in the Local API and the AI connector.</li>
 <li><b>Widgets</b> in the colours of the look on show: what is on air with a play button that is always up to date, and stations to tune in — as many as fit, with their short names, in the order of your list.</li>
 <li><b>Voice commands</b> on the Mac (⌥Space): "next", "stop", "play" and a station's name. Replies use the best English voice installed on your Mac.</li>
-<li><b>Preferences in iCloud</b>: station order, ratings and settings follow you between your devices.</li>
+<li><b>Preferences in iCloud</b>: station order, ratings and settings follow you between your devices. From 2026.12.101 everything comes along — looks and colours, the sound of the era, hidden stations, the explicit switch and every profile — and the file is in iCloud Drive as <b>Grand Universe Box</b>, ready for the coming Windows version (through iCloud for Windows).</li>
 <li><b>Real weather</b> (optional, off by default): the station's weather from the real forecast, or from the archive for a world set in an earlier year.</li>
 <li>A new app icon with a dark and a tinted look.</li>
 </ul>
 
 <h2>Better</h2>
 <ul>
+<li>Colours from the artwork, the glow, the title's flicker, where Our favourites takes its songs and songs of earlier eras now belong to each profile and travel with Sync with iCloud to your other devices and Windows.</li>
+<li>The Terms of Use (version 4) and the Privacy Policy now cover the Windows beta: supported PCs, iCloud for Windows and Windows Hello for the Master lock. The app asks you to agree to the new terms once.</li>
 <li>Headphones that drop out and come back: the radio picks up again instead of saying "playing" in silence.</li>
 <li>Playing from a widget while the app is closed keeps playing on the first tap.</li>
 <li>Voice commands with Bluetooth headphones listen through the Mac's own microphone, so the music keeps its full quality.</li>
@@ -41,7 +47,11 @@
 <li>A tap between a station ID and the next song is gone.</li>
 <li>Changing station from a widget or a shortcut tunes in with the dial sound, like in the app.</li>
 <li>In the Mac editor, a DJ's descriptions are shown in the Content tab but changed only in the DJ tab, and a world's location only in the World tab.</li>
-<li>The Privacy Policy is updated for iCloud, alarms and widgets.</li>
+<li>In the Mac editor, a station-wide intro or outro for a whole artist ("Artist --") is no longer reported as never playing; it plays over that artist's songs on every genre station of its DJ.</li>
+<li>Settings on the Mac open and switch tabs faster, each tab at its own height straight away.</li>
+<li>Switching Sync with iCloud on or off no longer freezes the app for seconds, on iPhone, iPad and Mac: the switch moves at once and the merge runs in the background.</li>
+<li>Coming back to the app after a while no longer freezes the station list for a moment: what each station plays now is worked out in the background, and so is the first station at launch.</li>
+<li>The Privacy Policy is updated for iCloud, alarms and widgets, and for the iCloud Drive folder (18 December).</li>
 </ul>
 
 </main>
