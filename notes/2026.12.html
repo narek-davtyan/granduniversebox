@@ -14,33 +14,55 @@
 </header>
 <main>
 <h1>Version 2026.12</h1>
-<p class="meta">Release notes · December 2026 · latest build 2026.12.117</p>
+<p class="meta">Release notes · December 2026 · latest build 2026.12.140</p>
 
 <p>Grand Universe Box now fits on your iPhone and iPad as well as on the Mac. From this release on, versions are named by year and month.</p>
 
 <h2>Windows beta</h2>
-<p>Grand Universe Box 2026.12.1 (build 1) for Windows is a portable beta for 64-bit Windows 10 (version 1809 or later) and Windows 11: unzip and run. It plays open and closed stations and shares your ratings, station order, looks and profiles with your Mac, iPhone and iPad through iCloud for Windows. It is not signed yet, so Windows may show a warning the first time (More info, then Run anyway). It includes the LAME MP3 encoder (LGPL) as a separate file, with its license in the LICENSES folder.</p>
+<p><b>Grand Universe Box 2026.12.2 (build 5)</b> for Windows is a portable beta for 64-bit Windows 10 (version 1809 or later) and Windows 11: unzip and run. <a href="../index.html#get-it">Download it from this site</a>. Version 2026.12.1 is no longer supported.</p>
+<ul>
+<li><b>Sync My Devices</b>: ratings, station order, looks and profiles stay the same as on your Mac, iPhone, iPad and Android devices, without an account.</li>
+<li><b>Stations from device to device</b>: the PC takes closed stations from your other devices and shares its own with them.</li>
+<li><b>Remove stations</b> in Settings ▸ Stations: one or several, to the Recycle Bin.</li>
+<li>The new Terms of Use (version 6) and Privacy Policy, the same for all versions.</li>
+</ul>
+<p>It plays open and closed stations, has the station editor, and can share your preferences through iCloud for Windows too. It is not signed yet, so Windows may show a warning the first time (More info, then Run anyway). It includes the LAME MP3 encoder (LGPL) as a separate file, with its license in the LICENSES folder.</p>
+
+<h2>Android beta</h2>
+<p>Grand Universe Box 2026.12.1 (build 1) for Android is a beta for phones and tablets with Android 10 or later, <a href="../index.html#get-it">downloaded from this site</a>, not from Google Play. It plays closed stations, with the looks, the sound of the era, profiles, ratings and history you know from iPhone; Android Auto, two widgets, a Quick Settings tile and real radio alarms with snooze; and Listen to My Mac. A Wear OS watch app controls the radio on the phone (<a href="../index.html#wear">how to install it</a>). It takes closed stations from your other devices and shares them, and keeps your preferences the same as theirs with Sync My Devices, or with Export and Import.</p>
 
 <h2>New</h2>
 <ul>
 <li><b>Convert Station to MP3</b> (Mac, Station menu): a FLAC station as MP3 320 kbps — an open station, or straight into a closed .gub without an open copy on the way, to save disk space. 44.1 kHz, or 48 kHz from a 48 kHz or higher station. Gapless, tagged, and everything measured carries over. The converted station keeps the FLAC's version, so the FLAC keeps playing on your Mac. The encoder is LAME 4.1 (December 2026), built into the app.</li>
+<li><b>Apple Watch</b> (watchOS 10 or later): a remote control for the radio on your iPhone — what is on air, play and stop, your stations, stars, the sleep timer and the volume.</li>
+<li><b>Sync My Devices</b> (optional): ratings, station order, looks and profiles stay the same on your Mac, iPhone and iPad without an account. Connect two devices once with a code; then they sync by themselves whenever both have the app open on the same network. The Windows and Android betas have it too.</li>
+<li><b>Stations from device to device</b>: an iPhone or iPad can now share its closed stations too (Settings ▸ Library ▸ Share My Stations), and the Mac can take them. The other device scans a QR code or types 6 digits; both are on the same Wi-Fi. A copy that was cut off goes on where it stopped.</li>
+<li><b>One Terms of Use and one Privacy Policy for all versions</b>, saying what applies to which app, from the Mac to both kinds of watch (terms version 6; the app asks you to agree once).</li>
 <li><b>Get Example Stations</b>: free example stations from this site, listed and downloaded in a minute. The app itself comes without music and stations.</li>
 <li><b>Wake up to the radio</b>: on the Mac, radio alarms with a fade-in, a volume and the days you choose (Settings, or Controls ▸ Alarms…). On iPhone and iPad, make a Time of Day automation in Shortcuts with the action "Wake Up to a Station".</li>
 <li><b>A top of the hour for each station</b>: the hour's break (station ID, sponsor, newscast) now comes at its own moment on each station, a few minutes either side of the hour, and some hours go without one, as on real radio.</li>
 <li><b>Never airs</b> (Mac editor): a station can go without commercials, sponsors, news, weather, traffic, sports or horoscopes. Nothing of those kinds plays after its songs, not even from the rest of the station or its world. Also in the Local API and the AI connector.</li>
 <li><b>Widgets</b> in the colours of the look on show: what is on air with a play button that is always up to date, and stations to tune in — as many as fit, with their short names, in the order of your list.</li>
 <li><b>Voice commands</b> on the Mac (⌥Space): "next", "stop", "play" and a station's name. Replies use the best English voice installed on your Mac.</li>
-<li><b>Preferences in iCloud</b>: station order, ratings and settings follow you between your devices. From 2026.12.101 everything comes along — looks and colours, the sound of the era, hidden stations, the explicit switch and every profile — and the file is in iCloud Drive as <b>Grand Universe Box</b>, ready for the coming Windows version (through iCloud for Windows).</li>
+<li><b>Preferences in iCloud</b>: station order, ratings and settings follow you between your devices. From 2026.12.101 everything comes along — looks and colours, the sound of the era, hidden stations, the explicit switch and every profile — and the file is in iCloud Drive as <b>Grand Universe Box</b>, shared with the Windows beta too (through iCloud for Windows).</li>
 <li><b>Real weather</b> (optional, off by default): the station's weather from the real forecast, or from the archive for a world set in an earlier year.</li>
 <li>A new app icon with a dark and a tinted look.</li>
 </ul>
 
 <h2>Better</h2>
 <ul>
+<li>Settings on iPhone and iPad use the same names as on the Mac: General (was Help, now first), Programming (was Radio) and Appearance (was Look). Listen to My Mac is now Listen to My Computer: it works with a Windows PC too.</li>
+<li>Get Stations is also in the Mac's Settings ▸ Stations, and shows the devices on your network by themselves: choose one and type its code.</li>
+<li>Smoother on iPhone and iPad: changes from other devices, new stations and saved ratings no longer hold up the screen.</li>
+<li>Remove stations on the Mac: Settings ▸ Stations, the trash button beside each one, or several at once. They go to the Trash.</li>
+<li>Play pressed right after opening the app, while the stations are still loading, now waits and starts the first station. Before, nothing played until the app was opened again or a station was chosen.</li>
+<li>A profile you delete stays deleted when Sync with iCloud is on.</li>
+<li>The Local API and the Claude connector can change a station right after it was closed: they use its open copy of the same version, without Reopen.</li>
+<li>Clips made for an album play even when its name has a character a file name can't hold, such as "/" or ":".</li>
+<li>The DJ talks less over one song: a clip in the middle of a song no longer shares it with an intro or outro, and an outro never runs straight into the DJ's sign-off.</li>
 <li>The station editor: switching a station between genre, station-wide and world-wide and back gives back what the switch took away (songs, add-ons, artwork, the DJ choice, Never airs). Edit Station opened from a station-wide station no longer empties its genre stations' name and description, and a station the library can't load is listed under Modify Station ▸ Can't Be Loaded with the reason.</li>
 <li>The editor's typing suggestions are solid and sit above the fields under them; its station menus and pickers are in alphabetical order.</li>
 <li>Colours from the artwork, the glow, the title's flicker, where Our favourites takes its songs and songs of earlier eras now belong to each profile and travel with Sync with iCloud to your other devices and Windows.</li>
-<li>The Terms of Use (version 4) and the Privacy Policy now cover the Windows beta: supported PCs, iCloud for Windows and Windows Hello for the Master lock. The app asks you to agree to the new terms once.</li>
 <li>Headphones that drop out and come back: the radio picks up again instead of saying "playing" in silence.</li>
 <li>Playing from a widget while the app is closed keeps playing on the first tap.</li>
 <li>Voice commands with Bluetooth headphones listen through the Mac's own microphone, so the music keeps its full quality.</li>

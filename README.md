@@ -1,5 +1,5 @@
 # granduniversebox
-Grand Universe Box — radio stations made from your own music, for Mac, iPhone and iPad. Site and updates.
+Grand Universe Box — radio stations made from your own music, for Mac, iPhone, iPad, Windows and Android. Site and updates.
 
 - **Making stations:** [making-stations.md](making-stations.md) — folders, file names, the editor, closing and sharing.
 - **Example stations:** `stations/index.json` (read by the app's *Get Stations*).

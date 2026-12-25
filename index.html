@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grand Universe Box</title>
-<meta name="description" content="Grand Universe Box — radio stations made from your own music, for Mac, iPhone and iPad. Free, offline, no accounts.">
+<meta name="description" content="Grand Universe Box — radio stations made from your own music, for Mac, iPhone, iPad, Windows and Android. Free, offline, no accounts.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,7 +21,8 @@
 <p>
   <a class="btn" href="https://github.com/narek-davtyan/granduniversebox/releases/latest/download/Grand-Universe-Box.dmg">Download for Mac</a>
   <a class="btn alt" href="https://apps.apple.com/app/id6840344802">Download on the App Store (iPhone and iPad)</a>
-  <a class="btn alt" href="https://github.com/narek-davtyan/granduniversebox/releases/download/win-v2026.12.1/GrandUniverseBox-2026.12.1-win-x64.zip">Download for Windows (beta)</a>
+  <a class="btn alt" href="https://github.com/narek-davtyan/granduniversebox/releases/download/win-v2026.12.2/GrandUniverseBox-2026.12.2-beta-win-x64.zip">Download for Windows (beta)</a>
+  <a class="btn alt" href="https://github.com/narek-davtyan/granduniversebox/releases/download/android-v2026.12.1/GrandUniverseBox-2026.12.1-android.apk">Download for Android (beta)</a>
 </p>
 
 <h2>What it is</h2>
@@ -30,7 +31,7 @@
   <li><b>Stations that live in their own worlds.</b> Every station belongs to a made-up place and year. Many have several eras: slide a station from one decade to the next and hear its DJs, ads and sound change with it.</li>
   <li><b>Your music, on your device.</b> Everything plays from files you own. No streaming, no account, no connection needed to listen.</li>
   <li><b>A station maker (Mac and Windows).</b> Build stations from your songs and clips in the visual editor, or through the app's <a href="api.html">Local API</a> — including from an AI assistant, with the built-in connector (<a href="api.html">MCP</a>). Either way the app checks every station, and can close it into a single signed .gub file to share.</li>
-  <li><b>Everywhere you listen.</b> Mac, iPhone, iPad and CarPlay, with widgets, the Lock Screen and Control Center, Siri and Shortcuts. On the Mac, Broadcast streams what you hear to your other devices at home.</li>
+  <li><b>Everywhere you listen.</b> Mac, iPhone, iPad, Apple Watch and CarPlay, with widgets, the Lock Screen and Control Center, Siri and Shortcuts; Windows and Android with Android Auto, as betas. On the Mac, Broadcast streams what you hear to your other devices at home.</li>
   <li><b>Free.</b> No ads, no in-app purchases, no subscriptions, no tracking.</li>
 </ul>
 
@@ -55,14 +56,25 @@
 <ul>
   <li>Anyone looking for instant music without files: a streaming app will suit you better.</li>
   <li>Anyone who wants news, weather or traffic about the real world. Here they belong to the station's world (real weather is an option, for fun only).</li>
-  <li>Anyone who wants to build stations on iPhone or iPad alone: the station editor is on the Mac and in the Windows beta. iPhone and iPad play stations made there or downloaded.</li>
+  <li>Anyone who wants to build stations on iPhone, iPad or Android alone: the station editor is on the Mac and in the Windows beta. iPhone, iPad and Android play stations made there or downloaded.</li>
 </ul>
 
 <h2 id="get-it">Get it</h2>
 <ul>
   <li><b>Mac:</b> <a href="https://github.com/narek-davtyan/granduniversebox/releases/latest/download/Grand-Universe-Box.dmg">download the app (.dmg)</a>, open it and drag Grand Universe Box to Applications. It is signed and notarized by Apple.</li>
   <li><b>iPhone and iPad:</b> <a href="https://apps.apple.com/app/id6840344802">get it on the App Store</a>. It appears under your Home Screen as <b>GrandUniBox</b> (GUB for short). It plays stations; stations are made on the Mac or in the Windows beta, or downloaded in the app with <b>Get Stations</b>.</li>
-  <li><b>Windows (beta):</b> <a href="https://github.com/narek-davtyan/granduniversebox/releases/download/win-v2026.12.1/GrandUniverseBox-2026.12.1-win-x64.zip">download the zip</a> (about 49 MB, 64-bit Windows 10 version 1809 or later, or Windows 11), unzip it anywhere and run <b>GrandUniverseBox.exe</b>. Nothing is installed; it is portable. The beta is not signed yet, so Windows may say it protected your PC: choose <b>More info</b>, then <b>Run anyway</b>. SHA-256 of the zip: <code>e237afa55d484288909b42c027c2e01e29961478cdd71181af6f63ac811a6fa2</code></li>
+  <li><b>Windows (beta):</b> <a href="https://github.com/narek-davtyan/granduniversebox/releases/download/win-v2026.12.2/GrandUniverseBox-2026.12.2-beta-win-x64.zip">download the zip</a> (about 49 MB, 64-bit Windows 10 version 1809 or later, or Windows 11), unzip it anywhere and run <b>GrandUniverseBox.exe</b>. Nothing is installed; it is portable. The beta is not signed yet, so Windows may say it protected your PC: choose <b>More info</b>, then <b>Run anyway</b>. SHA-256 of the zip: <code style="overflow-wrap:anywhere">43e258ea9f45bccf91c98dd6ab5902ad06da1b773ad4d064669364108b94222f</code></li>
+  <li id="android"><b>Android (beta):</b> <a href="https://github.com/narek-davtyan/granduniversebox/releases/download/android-v2026.12.1/GrandUniverseBox-2026.12.1-android.apk">download the app (.apk)</a> (about <!--android-size-->6<!--/--> MB, Android 10 or later) on your phone or tablet and open the file. Android asks once whether your browser may install apps: allow it, then go back and tap <b>Install</b>. The app isn't on Google Play; get it only from here. It tells you when a newer version is out: install that one over the old one, since uninstalling the app deletes its stations. For Android Auto, <b>Unknown sources</b> has to be on in Android Auto's developer settings (the app's Guide says how). SHA-256 of the file: <code style="overflow-wrap:anywhere"><!--android-sum-->17476bc28bfee8e2b4f36f9f1df908b85df4407ca78bd78f798febc1f5c1d27f<!--/--></code>. SHA-256 of its signing certificate: <code style="overflow-wrap:anywhere"><!--android-cert-->e0eb12cd265e7f27c367277e006d52aa42bd8519ef7698bd21f8b6fd90f0a595<!--/--></code></li>
+  <li id="wear"><b>Android watch (Wear OS, beta):</b> a remote control for the Android app, for a watch with Wear OS 3 or later. It doesn't install by itself: you put it on the watch from a computer, so it takes some technical patience.
+    <ol>
+      <li>Install the phone app above first.</li>
+      <li>On a computer, <a href="https://github.com/narek-davtyan/granduniversebox/releases/download/android-v2026.12.1/GrandUniverseBox-2026.12.1-wear.apk">download the watch app (.apk)</a> (about <!--wear-size-->2<!--/--> MB) and get Google's <a href="https://developer.android.com/tools/releases/platform-tools">SDK Platform-Tools</a>, which contain <code>adb</code>.</li>
+      <li>On the watch, switch on developer options (in the settings, under About, tap the build or software number until it says so), then <b>ADB debugging</b> and <b>Wireless debugging</b>. The watch and the computer must be on the same Wi-Fi.</li>
+      <li>Under Wireless debugging choose <b>Pair new device</b>. On the computer run <code>adb pair ADDRESS:PORT</code> with what the watch shows, and type its code.</li>
+      <li>Go back to Wireless debugging and run <code>adb connect ADDRESS:PORT</code> with the address shown there (the port is another one), then <code>adb -s ADDRESS:PORT install GrandUniverseBox-2026.12.1-wear.apk</code>.</li>
+      <li>Switch wireless debugging off again.</li>
+    </ol>
+    The watch app doesn't update itself: install a newer file the same way. SHA-256 of the file: <code style="overflow-wrap:anywhere"><!--wear-sum-->c4d5975f5cb809e547923b706e1ec0bb2ea53792bf24d86b3d636b182d0b4d4f<!--/--></code>. It is signed with the same certificate as the phone app.</li>
 </ul>
 
 <h2>Example stations</h2>
@@ -75,16 +87,22 @@
 <ul>
   <li><b>Mac:</b> macOS 12.6 or later.</li>
   <li><b>iPhone and iPad:</b> iOS or iPadOS 16.2 or later.</li>
+  <li><b>Apple Watch:</b> watchOS 10 or later, as a remote control for the iPhone.</li>
   <li>A few features, such as widgets, need macOS 14 or iOS 18.</li>
+  <li><b>Windows (beta):</b> 64-bit Windows 10 version 1809 or later, or Windows 11.</li>
+  <li><b>Android (beta):</b> Android 10 or later.</li>
+  <li><b>Android watch (beta):</b> Wear OS 3 or later, as a remote control for the Android phone.</li>
+  <li><b>In the car:</b> CarPlay with an iPhone, Android Auto with an Android phone.</li>
 </ul>
 
 <h2>Questions</h2>
-<p><b>Do I need the internet?</b> No, listening works fully offline. The app goes online only for a few things: to download stations when you ask for them, to check once a day whether your version is still supported (you can switch this off in Settings), and, if you turn it on, to fetch real weather for the station's world. On iPhone and iPad it uses mobile data for these only if you allow it in Settings.</p>
+<p><b>Do I need the internet?</b> No, listening works fully offline. The app goes online only for a few things: to download stations when you ask for them, to check once a day whether your version is still supported (you can switch this off in Settings), and, if you turn it on, to fetch real weather for the station's world. On iPhone, iPad and Android it uses mobile data for these only if you allow it in Settings.</p>
 <p><b>Does it come with music?</b> No. Start with the free example stations (open the app and tap Get Stations), then make your own from your songs.</p>
-<p><b>Can I share a station?</b> Yes, within limits. On the Mac or Windows you can close a station into a .gub file and send it, or let iPhones and iPads on your home network fetch it from your Mac with its access code. But a station carries its songs and clips, so share it only where you have the right to. Most music you buy is licensed for your personal use only.</p>
-<p><b>Does it collect my data?</b> No. Your library, ratings and history stay on your devices, unless you turn on iCloud (which keeps only the app's preferences, in your own iCloud account, in a folder called Grand Universe Box in iCloud Drive) or copy or move the files somewhere yourself. See the <a href="privacy.html">Privacy Policy</a>.</p>
+<p><b>Can I share a station?</b> Yes, within limits. On the Mac or Windows you can close a station into a .gub file and send it, or let your other devices on the same Wi-Fi fetch it with an access code — from a computer, and from an iPhone or iPad too. But a station carries its songs and clips, so share it only where you have the right to. Most music you buy is licensed for your personal use only.</p>
+<p><b>Does it collect my data?</b> No. Your library, ratings and history stay on your devices, unless you turn on iCloud (which keeps only the app's preferences, in your own iCloud account, in a folder called Grand Universe Box in iCloud Drive) or Sync My Devices (the same preferences, sent straight between your own devices on your network), or copy or move the files somewhere yourself. See the <a href="privacy.html">Privacy Policy</a>.</p>
 <p><b>Do I need a Mac to make a station?</b> No: stations can be made on a Mac or in the Windows beta, in the visual editor or through the <a href="api.html">Local API</a> and its connector for AI assistants (MCP). iPhone and iPad play stations made on a Mac or a Windows PC, or downloaded.</p>
-<p><b>Is there a Windows version?</b> It is being tested as a beta, for 64-bit Windows 10 (version 1809 or later) and Windows 11, and is available to download above (<a href="#get-it">Get it</a>). It is portable and not signed yet, so Windows may warn you the first time. It plays your stations, open and closed, has the station editor, closing and MP3 conversion, and shares your ratings, station order, looks and profiles with your Mac, iPhone and iPad through iCloud for Windows: switch on <b>Sync with iCloud</b> on your Apple devices, and the preferences appear in iCloud Drive as <b>Grand Universe Box</b>.</p>
+<p><b>Is there a Windows version?</b> It is being tested as a beta, for 64-bit Windows 10 (version 1809 or later) and Windows 11, and is available to download above (<a href="#get-it">Get it</a>). It is portable and not signed yet, so Windows may warn you the first time. It plays your stations, open and closed, has the station editor, closing and MP3 conversion, and shares your ratings, station order, looks and profiles with your Mac, iPhone and iPad through iCloud for Windows: switch on <b>Sync with iCloud</b> on your Apple devices, and the preferences appear in iCloud Drive as <b>Grand Universe Box</b>. Without iCloud, <b>Sync My Devices</b> does it straight over your own network.</p>
+<p><b>Is there an Android version?</b> Yes, as a beta for phones and tablets with Android 10 or later, to download from this page (<a href="#get-it">Get it</a>). It plays closed stations (.gub files), has Android Auto, widgets and radio alarms, and can play what your Mac broadcasts at home. There is a <a href="#wear">watch app for Wear OS</a> to control it. Your ratings, station order, looks and profiles stay the same as on your other devices with <b>Sync My Devices</b>, or come over with Export and Import. Stations are made on a Mac or a Windows PC.</p>
 
 </main>
 <footer>
